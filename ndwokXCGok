@@ -1,0 +1,28 @@
+import random
+
+# Generate a random list of numbers
+random_list = [random.randint(1, 100) for _ in range(10)]
+
+# Sort the list in ascending order
+random_list.sort()
+
+# Print the sorted list
+print(random_list)
+
+# Calculate the sum of the list
+total_sum = sum(random_list)
+print("Sum of the list:", total_sum)
+
+# Find the maximum and minimum values in the list
+max_value = max(random_list)
+min_value = min(random_list)
+print("Maximum value in the list:", max_value)
+print("Minimum value in the list:", min_value)
+
+# Shuffle the list
+random.shuffle(random_list)
+print("Shuffled list:", random_list)
+
+# Generate a random number
+random_number = random.choice(random_list)
+print("Random number from the list:", random_number)
